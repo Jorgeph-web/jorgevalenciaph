@@ -61,7 +61,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
-<link rel="preload" as="image" href="../img/hero-mujeres.jpg" fetchpriority="high" />
+<link rel="preload" as="image" href="../img/hero-mujeres.jpg?v=2" fetchpriority="high" />
 <link rel="preload" as="style" href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=satoshi@400,500,700&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=JetBrains+Mono:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
 <noscript>
@@ -116,7 +116,9 @@ nav.menu a:hover{color:var(--g3)}
 @media(max-width:860px){.burger{display:flex}.bar .bar-link{display:none}}
 
 .hero{position:relative;min-height:90vh;display:flex;align-items:center;overflow:hidden}
-.hero-bg{position:absolute;inset:0;z-index:0;background:url('../img/hero-mujeres.jpg') center 22%/cover;filter:grayscale(.1) brightness(.8);transform:scale(1.04);animation:kb 14s ease-out forwards}
+.hero-bg{position:absolute;inset:0;z-index:0;background:url('../img/hero-mujeres.jpg?v=2') center 30%/cover;filter:grayscale(.1) brightness(.8);transform:scale(1.04);animation:kb 14s ease-out forwards}
+/* en computador la foto va a la derecha, a toda la altura, para no quedar detrás del texto */
+@media(min-width:861px){.hero-bg{background:#0b0b0b url('../img/hero-mujeres.jpg?v=2') right 8% center/auto 100% no-repeat;filter:brightness(.92)}}
 @keyframes kb{to{transform:scale(1)}}
 .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(95deg,rgba(11,11,11,.86) 0%,rgba(11,11,11,.6) 34%,rgba(11,11,11,.25) 60%,transparent 100%),linear-gradient(180deg,rgba(11,11,11,.1),transparent 30%,rgba(11,11,11,.35))}
 .hero-in{position:relative;z-index:2;padding:80px 0;max-width:620px;margin-left:clamp(26px,7vw,130px)}
